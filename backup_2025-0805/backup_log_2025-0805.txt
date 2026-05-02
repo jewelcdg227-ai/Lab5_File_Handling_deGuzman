@@ -1,0 +1,18 @@
+Student: Jewel de Guzman (2025-0805)
+Original: intro_2025-0805.txt
+Backup: intro_2025-0805_2025-0805_20260427_010239.txt
+Time: 20260427_010239
+Size: 70 bytes
+------------------------------
+Student: Jewel de Guzman (2025-0805)
+Original: intro_2025-0805.txt
+Backup: intro_2025-0805_2025-0805_20260427_010613.txt
+Time: 20260427_010613
+Size: 70 bytes
+------------------------------
+Student: Jewel de Guzman (2025-0805)
+Original: intro_2025-0805.txt
+Backup: intro_2025-0805_20260427_010733.txt
+Time: 20260427_010733
+Size: 70 bytes
+------------------------------
